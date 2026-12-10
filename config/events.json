@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "symbol": "AVGO",
-      "event_type": "earnings",
-      "date": "2026-12-09",
-      "title": "AVGO earnings",
-      "source": "yfinance (verify primary IR source before trading)",
-      "risk_level": "high"
-    },
-    {
       "symbol": "ORCL",
       "event_type": "earnings",
       "date": "2026-12-14",
@@ -34,13 +26,14 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-09T20:47:33+00:00",
+    "last_updated": "2026-12-10T22:32:05+00:00",
     "source_mode": "generated",
     "horizon_days": 45,
     "status": "degraded",
     "earnings_lookup_no_event_or_failed": [
       "NVDA",
       "AMD",
+      "AVGO",
       "MRVL",
       "LRCX",
       "AMAT",
