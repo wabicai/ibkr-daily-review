@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "symbol": "ORCL",
-      "event_type": "earnings",
-      "date": "2026-12-14",
-      "title": "ORCL earnings",
-      "source": "yfinance (verify primary IR source before trading)",
-      "risk_level": "high"
-    },
-    {
       "symbol": "MU",
       "event_type": "earnings",
       "date": "2026-12-17",
@@ -23,10 +15,90 @@
       "title": "TSM earnings",
       "source": "yfinance (verify primary IR source before trading)",
       "risk_level": "high"
+    },
+    {
+      "symbol": "GLW",
+      "event_type": "earnings",
+      "date": "2027-01-26",
+      "title": "GLW earnings",
+      "source": "yfinance (verify primary IR source before trading)",
+      "risk_level": "high"
+    },
+    {
+      "symbol": "000660.KS",
+      "event_type": "earnings",
+      "date": "2027-01-27",
+      "title": "000660.KS earnings",
+      "source": "yfinance (verify primary IR source before trading)",
+      "risk_level": "high"
+    },
+    {
+      "symbol": "005930.KS",
+      "event_type": "earnings",
+      "date": "2027-01-27",
+      "title": "005930.KS earnings",
+      "source": "yfinance (verify primary IR source before trading)",
+      "risk_level": "high"
+    },
+    {
+      "symbol": "LRCX",
+      "event_type": "earnings",
+      "date": "2027-01-27",
+      "title": "LRCX earnings",
+      "source": "yfinance (verify primary IR source before trading)",
+      "risk_level": "high"
+    },
+    {
+      "symbol": "META",
+      "event_type": "earnings",
+      "date": "2027-01-27",
+      "title": "META earnings",
+      "source": "yfinance (verify primary IR source before trading)",
+      "risk_level": "high"
+    },
+    {
+      "symbol": "MSFT",
+      "event_type": "earnings",
+      "date": "2027-01-27",
+      "title": "MSFT earnings",
+      "source": "yfinance (verify primary IR source before trading)",
+      "risk_level": "high"
+    },
+    {
+      "symbol": "TSLA",
+      "event_type": "earnings",
+      "date": "2027-01-27",
+      "title": "TSLA earnings",
+      "source": "yfinance (verify primary IR source before trading)",
+      "risk_level": "high"
+    },
+    {
+      "symbol": "285A.T",
+      "event_type": "earnings",
+      "date": "2027-01-28",
+      "title": "285A.T earnings",
+      "source": "yfinance (verify primary IR source before trading)",
+      "risk_level": "high"
+    },
+    {
+      "symbol": "AAPL",
+      "event_type": "earnings",
+      "date": "2027-01-28",
+      "title": "AAPL earnings",
+      "source": "yfinance (verify primary IR source before trading)",
+      "risk_level": "high"
+    },
+    {
+      "symbol": "KLAC",
+      "event_type": "earnings",
+      "date": "2027-01-28",
+      "title": "KLAC earnings",
+      "source": "yfinance (verify primary IR source before trading)",
+      "risk_level": "high"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-11T23:21:33+00:00",
+    "last_updated": "2026-12-15T01:28:29+00:00",
     "source_mode": "generated",
     "horizon_days": 45,
     "status": "degraded",
@@ -35,21 +107,14 @@
       "AMD",
       "AVGO",
       "MRVL",
-      "LRCX",
       "AMAT",
-      "KLAC",
-      "AAPL",
-      "MSFT",
       "AMZN",
-      "META",
       "GOOGL",
-      "TSLA",
+      "ORCL",
       "PLTR",
       "QQQ",
       "SNDK",
-      "000660.KS",
       "COHR",
-      "GLW",
       "AMKR",
       "ALAB",
       "CRDO",
@@ -62,9 +127,7 @@
       "DRAM",
       "TLT",
       "GLD",
-      "ENTG",
-      "005930.KS",
-      "285A.T"
+      "ENTG"
     ],
     "note": "Earnings use yfinance discovery and must be verified against primary IR sources before trading. Macro dates are reviewed constants."
   },
