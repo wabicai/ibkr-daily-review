@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "symbol": "MU",
-      "event_type": "earnings",
-      "date": "2026-12-17",
-      "title": "MU earnings",
-      "source": "yfinance (verify primary IR source before trading)",
-      "risk_level": "high"
-    },
-    {
       "symbol": "TSM",
       "event_type": "earnings",
       "date": "2027-01-14",
@@ -95,23 +87,31 @@
       "title": "KLAC earnings",
       "source": "yfinance (verify primary IR source before trading)",
       "risk_level": "high"
+    },
+    {
+      "symbol": "PLTR",
+      "event_type": "earnings",
+      "date": "2027-02-01",
+      "title": "PLTR earnings",
+      "source": "yfinance (verify primary IR source before trading)",
+      "risk_level": "high"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-17T12:55:41+00:00",
+    "last_updated": "2026-12-18T12:36:31+00:00",
     "source_mode": "generated",
     "horizon_days": 45,
     "status": "degraded",
     "earnings_lookup_no_event_or_failed": [
       "NVDA",
       "AMD",
+      "MU",
       "AVGO",
       "MRVL",
       "AMAT",
       "AMZN",
       "GOOGL",
       "ORCL",
-      "PLTR",
       "QQQ",
       "SNDK",
       "COHR",
