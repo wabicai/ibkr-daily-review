@@ -9,14 +9,6 @@
       "risk_level": "high"
     },
     {
-      "symbol": "GLW",
-      "event_type": "earnings",
-      "date": "2027-01-26",
-      "title": "GLW earnings",
-      "source": "yfinance (verify primary IR source before trading)",
-      "risk_level": "high"
-    },
-    {
       "symbol": "000660.KS",
       "event_type": "earnings",
       "date": "2027-01-27",
@@ -29,6 +21,14 @@
       "event_type": "earnings",
       "date": "2027-01-27",
       "title": "005930.KS earnings",
+      "source": "yfinance (verify primary IR source before trading)",
+      "risk_level": "high"
+    },
+    {
+      "symbol": "GLW",
+      "event_type": "earnings",
+      "date": "2027-01-27",
+      "title": "GLW earnings",
       "source": "yfinance (verify primary IR source before trading)",
       "risk_level": "high"
     },
@@ -95,30 +95,73 @@
       "title": "PLTR earnings",
       "source": "yfinance (verify primary IR source before trading)",
       "risk_level": "high"
+    },
+    {
+      "symbol": "AMD",
+      "event_type": "earnings",
+      "date": "2027-02-02",
+      "title": "AMD earnings",
+      "source": "yfinance (verify primary IR source before trading)",
+      "risk_level": "high"
+    },
+    {
+      "symbol": "ARM",
+      "event_type": "earnings",
+      "date": "2027-02-03",
+      "title": "ARM earnings",
+      "source": "yfinance (verify primary IR source before trading)",
+      "risk_level": "high"
+    },
+    {
+      "symbol": "COHR",
+      "event_type": "earnings",
+      "date": "2027-02-03",
+      "title": "COHR earnings",
+      "source": "yfinance (verify primary IR source before trading)",
+      "risk_level": "high"
+    },
+    {
+      "symbol": "GOOGL",
+      "event_type": "earnings",
+      "date": "2027-02-03",
+      "title": "GOOGL earnings",
+      "source": "yfinance (verify primary IR source before trading)",
+      "risk_level": "high"
+    },
+    {
+      "symbol": "AMZN",
+      "event_type": "earnings",
+      "date": "2027-02-04",
+      "title": "AMZN earnings",
+      "source": "yfinance (verify primary IR source before trading)",
+      "risk_level": "high"
+    },
+    {
+      "symbol": "ENTG",
+      "event_type": "earnings",
+      "date": "2027-02-04",
+      "title": "ENTG earnings",
+      "source": "yfinance (verify primary IR source before trading)",
+      "risk_level": "high"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-18T12:36:31+00:00",
+    "last_updated": "2026-12-21T15:02:02+00:00",
     "source_mode": "generated",
     "horizon_days": 45,
     "status": "degraded",
     "earnings_lookup_no_event_or_failed": [
       "NVDA",
-      "AMD",
       "MU",
       "AVGO",
       "MRVL",
       "AMAT",
-      "AMZN",
-      "GOOGL",
       "ORCL",
       "QQQ",
       "SNDK",
-      "COHR",
       "AMKR",
       "ALAB",
       "CRDO",
-      "ARM",
       "PSTG",
       "VRT",
       "SPY",
@@ -126,8 +169,7 @@
       "SMH",
       "DRAM",
       "TLT",
-      "GLD",
-      "ENTG"
+      "GLD"
     ],
     "note": "Earnings use yfinance discovery and must be verified against primary IR sources before trading. Macro dates are reviewed constants."
   },
