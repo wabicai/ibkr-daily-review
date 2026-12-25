@@ -143,10 +143,18 @@
       "title": "ENTG earnings",
       "source": "yfinance (verify primary IR source before trading)",
       "risk_level": "high"
+    },
+    {
+      "symbol": "AMKR",
+      "event_type": "earnings",
+      "date": "2027-02-08",
+      "title": "AMKR earnings",
+      "source": "yfinance (verify primary IR source before trading)",
+      "risk_level": "high"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-24T13:45:19+00:00",
+    "last_updated": "2026-12-25T13:38:40+00:00",
     "source_mode": "generated",
     "horizon_days": 45,
     "status": "degraded",
@@ -159,7 +167,6 @@
       "ORCL",
       "QQQ",
       "SNDK",
-      "AMKR",
       "ALAB",
       "CRDO",
       "PSTG",
