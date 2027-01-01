@@ -81,6 +81,14 @@
       "risk_level": "high"
     },
     {
+      "symbol": "SNDK",
+      "event_type": "earnings",
+      "date": "2027-01-28",
+      "title": "SNDK earnings",
+      "source": "yfinance (verify primary IR source before trading)",
+      "risk_level": "high"
+    },
+    {
       "symbol": "285A.T",
       "event_type": "earnings",
       "date": "2027-01-29",
@@ -161,14 +169,6 @@
       "risk_level": "high"
     },
     {
-      "symbol": "SNDK",
-      "event_type": "earnings",
-      "date": "2027-02-10",
-      "title": "SNDK earnings",
-      "source": "yfinance (verify primary IR source before trading)",
-      "risk_level": "high"
-    },
-    {
       "symbol": "VRT",
       "event_type": "earnings",
       "date": "2027-02-10",
@@ -186,7 +186,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-31T14:25:37+00:00",
+    "last_updated": "2027-01-01T14:53:34+00:00",
     "source_mode": "generated",
     "horizon_days": 45,
     "status": "degraded",
